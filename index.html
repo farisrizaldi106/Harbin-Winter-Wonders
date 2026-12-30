@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" data-theme="dark" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Harbin Winter Wonders — Harbin Ice &amp; Snow World Guide</title>
+    <meta
+      name="description"
+      content="Discover Harbin Ice & Snow World — China's colossal illuminated ice kingdom. Explore main attractions, subzero survival tips, interactive packing checklist, and international visitor essentials."
+    />
+    <meta property="og:title" content="Harbin Winter Wonders — Sculpted by Ice. Illuminated by Night." />
+    <meta
+      property="og:description"
+      content="A modern luxury travel portal introducing Harbin Ice & Snow World to international travelers."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#040914" />
+    <script>
+      try {
+        var savedTheme = localStorage.getItem('harbin-winter-wonders-theme-v1');
+        var theme = savedTheme === 'light' || savedTheme === 'dark' ? savedTheme : 'dark';
+        document.documentElement.setAttribute('data-theme', theme);
+        var savedLang = localStorage.getItem('harbin-winter-wonders-lang-v1');
+        var langMap = { EN: 'en', ID: 'id', ZH: 'zh-Hans', JA: 'ja', RU: 'ru' };
+        if (savedLang && langMap[savedLang]) {
+          document.documentElement.setAttribute('lang', langMap[savedLang]);
+        }
+        var metaTheme = document.querySelector('meta[name="theme-color"]');
+        if (metaTheme) metaTheme.setAttribute('content', theme === 'light' ? '#f4f8fc' : '#040914');
+      } catch (e) {}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
